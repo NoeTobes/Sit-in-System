@@ -1,0 +1,64 @@
+body {
+    background: linear-gradient(to right, #c0cbcf, #689790);
+    min-height: 100vh;
+}
+
+
+.navbar {
+    background: rgb(66, 141, 216) !important;
+    height: 80px;
+    padding-left:10px;
+}
+h2{
+    font-family:monospace;
+}
+.ul,li,a{
+ display: block;
+  color: white;
+  text-decoration: none;
+  text-align: right;
+  padding: 10px 12px;
+}
+.ul,li{
+    float:right;    
+}
+
+
+.navbar img {
+    height: 50px;
+}
+
+
+.center-wrapper {
+    min-height: 90vh;
+}
+
+
+.form-card {
+    border-radius: 15px;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+
+.message {
+    font-weight: 600;
+}
+.btn-primary {
+    background-color: rgb(66, 141, 216);
+    border-color: rgb(66, 141, 216);
+}
+.btn-primary {
+    background-color: rgb(66, 141, 216);
+    border-color: rgb(66, 141, 216);
+}
+
+.btn-primary:hover {
+    background-color: rgb(56, 121, 196); 
+    border-color: rgb(56, 121, 196);
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
